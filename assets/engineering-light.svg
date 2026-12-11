@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="156" viewBox="0 0 780 156" role="img" aria-label="Engineering pipeline">
+ <style>.pulse{animation:travel 4s linear infinite} @keyframes travel{0%{transform:translateX(0);opacity:0} 10%,90%{opacity:1} 100%{transform:translateX(78px);opacity:0}} @media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}</style>
+ <rect x="1" y="1" width="778" height="154" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+ <g font-family="monospace" font-size="12" fill="#57606a"><text x="24" y="26">DANA / ENGINEERING</text><text x="756" y="26" text-anchor="end" fill="#087f5b">● BUILD MODE</text></g>
+ <g stroke="#d0d7de" fill="none" stroke-width="1.5"><path d="M210 72H310 M470 72H570 M390 94V119H470"/><rect x="24" y="50" width="186" height="44" rx="5"/><rect x="310" y="50" width="160" height="44" rx="5"/><rect x="570" y="50" width="186" height="44" rx="5"/></g>
+ <g font-family="monospace" font-size="15" fill="#24292f" text-anchor="middle"><text x="117" y="77">interface.tsx</text><text x="390" y="77">api.ts</text><text x="663" y="77">data.sql</text></g>
+ <g font-family="monospace" font-size="12" fill="#57606a"><text x="24" y="124">01 / experience</text><text x="480" y="123" fill="#087f5b">+ applied AI</text><text x="756" y="124" text-anchor="end">03 / persistence</text></g>
+ <g fill="#087f5b"><path d="M299 68l7 4-7 4z M559 68l7 4-7 4z"/><circle class="pulse" cx="220" cy="72" r="3"/><circle class="pulse" cx="480" cy="72" r="3" style="animation-delay:1s"/></g>
+ </svg>
